@@ -63,4 +63,8 @@ I am a software development student currently halfway through my degree. I’m e
   <img src= "https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white">
 </a>
 
+<h2>Github stats:</h2> 
+
+[![](https://github-readme-stats.vercel.app/api?username=Elias587-ux&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/Elias587-ux)
+[![](https://github-readme-streak-stats.herokuapp.com/?user=Elias587-ux&theme=material-palenight)](https://github.com/Elias587-ux)
 
